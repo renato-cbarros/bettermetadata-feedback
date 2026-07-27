@@ -1,0 +1,51 @@
+name: 💡 Feedback
+description: Share an idea, suggestion, or general feedback about Better Metadata.
+title: "[Feedback]: "
+labels:
+  - feedback
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time to share your feedback!
+
+        Whether you have an idea for a new feature, a suggestion for improvement, or simply want to share your experience, we'd love to hear it.
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Feedback Category
+      options:
+        - Feature Request
+        - Improvement
+        - User Experience
+        - Metadata Quality
+        - Translation
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Your Feedback
+      description: Tell us what's on your mind.
+      placeholder: I would like to...
+    validations:
+      required: true
+
+  - type: textarea
+    id: benefit
+    attributes:
+      label: Why would this be useful?
+      description: Explain how this would improve Better Metadata.
+      placeholder: This would help because...
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Information
+      description: Add screenshots, examples, mockups, or any other context if applicable.
