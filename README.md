@@ -47,6 +47,7 @@ Better Metadata enhances information such as:
 ## Links
 
 - 🧩 Install Addon: https://addon.bettermetadata.com/configure
+- 📚 Documentation: https://stremio-addons.net/addons/better-metadata
 
 ## Thank You
 
