@@ -5,3 +5,6 @@ contact_links:
   - name: 🧩 Install Better Metadata
     url: https://addon.bettermetadata.com/configure
     about: Install the latest version of the addon.
+  - name: 📚 Documentation
+    url: https://stremio-addons.net/addons/better-metadata
+    about: Learn more about Better Metadata and its features.
